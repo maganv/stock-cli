@@ -1,0 +1,14 @@
+[package]
+name = "stock-cli"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+yahoo_finance_api = "2.2"
+tokio = { version = "1", features = ["full"] }
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+dirs = "5"
+colored = "2"
+time = { version = "0.3", features = ["macros"] }
